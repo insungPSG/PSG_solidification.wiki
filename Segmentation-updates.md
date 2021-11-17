@@ -1,4 +1,4 @@
 created on 17/11/21
 
 17/11/21, 14:48 
-I uploaded a segmentation code on the main channel. It's a quite simple code and written without OpticalFlow algorithm. You can simply play with the code, especially, imreducehaze, imadjust, and other thresholding methods.
+I uploaded a segmentation code (segmentation22.m) on the main channel. It's a quite simple code and written without OpticalFlow algorithm to detect lead droplets during solidification (PETRA21_009a). You can simply play with the code, especially, imreducehaze, imadjust, and other thresholding parameters.
