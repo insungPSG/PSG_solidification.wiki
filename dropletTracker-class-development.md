@@ -17,5 +17,5 @@ Implementing a second algorithm for tracking based on optical flow and KNN algor
 1. alg 1    Kalman flt       Hungarian alg
 1. alg 2    OF + Kalman flt       KNN
 
-Wrote the backbone of the knn algorithm, but need to sort out the boundary conditions, when a track goes out the image.
+Wrote the backbone of the knn algorithm, but need to sort out the boundary conditions, when a track goes out the image. Continue from line 520 dropletTracker
 
