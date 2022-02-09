@@ -1,4 +1,4 @@
-@ 2021 11 17 - EL
+1. @ 2021 11 17 - EL
 
 The tracking algorithm based on the James Munkres' variant of the Hungarian assignment algorithm is slow. 
 Attempt to speed it up have not been very successful so far.
@@ -14,5 +14,5 @@ Uploaded a skeleton of tracking code on Insung branch. Needs to be improved (in 
 Implementing a second algorithm for tracking based on optical flow and KNN algorithm for tracking.
 
           Predict             Match
-alg 1    Kalman flt       Hungarian alg
-alg 2    OF + Kalman flt       KNN
+1. alg 1    Kalman flt       Hungarian alg
+1. alg 2    OF + Kalman flt       KNN
