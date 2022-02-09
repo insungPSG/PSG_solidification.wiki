@@ -8,3 +8,11 @@ Implementing another tracking algorithm based on optical flow and k-nearest neig
 @ 2021 11 22 - Insung
 
 Uploaded a skeleton of tracking code on Insung branch. Needs to be improved (in terms of detection & tracking) but quite fast so far.
+
+@ 2022 02 09 - Enzo
+
+Implementing a second algorithm for tracking based on optical flow and KNN algorithm for tracking.
+
+          Predict             Match
+alg 1    Kalman flt       Hungarian alg
+alg 2    OF + Kalman flt       KNN
