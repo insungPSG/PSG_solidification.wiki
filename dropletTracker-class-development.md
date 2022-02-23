@@ -24,7 +24,7 @@ Wrote the backbone of the knn algorithm, but need to sort out the boundary condi
 Debugging the KNN algorithm. potential problem of double assignment of tracks to new detections in the knnserachInt function in the dropletTracker class.
 Made some progress, now the algorithm works but there is still a bug when droplets are predicted to go outside the FOV using OF. 
 
-NEXT TIME --> continue from 'detectionToTrackAssignment' methods, in the 'knn' algorithm add boundary conditions for droplets that navigate outside the FOV.
+NEXT TIME --> continue from 'detectionToTrackAssignment' methods, in the 'knn' algorithm add boundary conditions for droplets that navigate outside the FOV (line 298).
 
 
 
