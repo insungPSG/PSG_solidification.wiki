@@ -26,5 +26,10 @@ Made some progress, now the algorithm works but there is still a bug when drople
 
 NEXT TIME --> continue from 'detectionToTrackAssignment' methods, in the 'knn' algorithm add boundary conditions for droplets that navigate outside the FOV (line 298).
 
+@ 2022 03 03 - Enzo
+
+Corrected the bug in the 'detectionToTrackAssignment' methods, in the 'knn' algorithm. 
+Run a quick test and seems to work! Need more testing
+
 
 
